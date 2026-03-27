@@ -2,7 +2,7 @@
 
 Educational systems project that implements external merge sort for heap files using block-level storage primitives.
 
-Built for the course Database Systems Implementation (Winter 2024-2025), this repository focuses on sorting large record sets when RAM is limited and data must be processed in disk blocks.
+Built for the course Database Systems Implementation, this repository focuses on sorting large record sets when RAM is limited and data must be processed in disk blocks.
 
 ## Project Goal
 
